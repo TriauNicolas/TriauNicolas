@@ -1,6 +1,6 @@
 <p align="center">
  <h1 align="center">Hello There 👋 </h1>
- <p align="center">Developer at Pecking Crow Studio & Freelance developer for New-Energy</p>
+ <p align="center">Developer at New-Energy</p>
  <div align="center">
   <a href="https://www.linkedin.com/in/nicolastriau/">
     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height=25>
