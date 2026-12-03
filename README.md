@@ -12,7 +12,6 @@
 </p>
 
 ### Some informations about me
-- 🎮 I’m currently working at Pecking Crow Studio
 - ⚡ Also working as a Freelance at New-Energy
 - 🌱 Finished learning at Hetic. Now I'm a teacher !
 - 💬 Ask me to not being corporative 
